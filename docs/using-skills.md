@@ -7,6 +7,7 @@ to an available file. Referenced instructions load when needed, not automaticall
 | Need | Skills |
 | --- | --- |
 | Apply the writing style throughout work | unslop, retaining its "Must always apply" instruction |
+| Leave touched areas cleaner than you found them | boy-scout, retaining its "Must always apply" instruction |
 | Check shared meaning and intended actions before proceeding | align |
 | Stress-test an idea | grilling |
 | Interview, refine terms, and write a spec when asked | grill-with-docs |
@@ -25,7 +26,7 @@ to an available file. Referenced instructions load when needed, not automaticall
 | Choice | Meaning |
 | --- | --- |
 | Investment | Long-lived code earns maintenance effort; a PoC favors clear, reversible shortcuts |
-| Cleanup scope | Requirement-focused by default; related cleanup or broader refactoring needs corresponding authority |
+| Cleanup scope | `touched` by default via boy-scout; `context` mode or broader refactoring via `AGENTS.md` or prompt |
 | Work rhythm | Pause after coherent slices or work longer autonomously |
 | Review coverage | Full ownership, focused human review, or delegated verification |
 | Portion size | How much the user sees at once, independent of implementation slice size |
@@ -35,7 +36,7 @@ to an available file. Referenced instructions load when needed, not automaticall
 > portions. Keep full ownership; don't commit.
 
 AI validation precedes handoff in every mode. Tests may follow implementation.
-Disposable probes can help development; retained tests must justify maintenance cost.
+Disposable probes are encouraged during development; remove them or clean them up into maintainable tests before handoff.
 Full ownership includes tests and deletions, with confirmations tied to inspected
 content. Each portion gives a rough effort-based progress estimate alongside the portion
 count. A tour explains the changes using file references and optional questions.
